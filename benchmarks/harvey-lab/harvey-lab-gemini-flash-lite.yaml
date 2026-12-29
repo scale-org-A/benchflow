@@ -1,0 +1,8 @@
+source:
+  repo: benchflow-ai/benchmarks
+  path: datasets/harvey-lab/tasks
+
+agent: gemini
+model: gemini/gemini-3.5-flash-lite
+environment: docker
+concurrency: 4

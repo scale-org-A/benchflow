@@ -1,0 +1,2993 @@
+[
+  {
+    "name": "terminal-bench",
+    "version": "2.0",
+    "description": "Terminal-Bench 2.0: 89 tasks in a terminal, pinned by BenchFlow to commit 69671fba with a content digest per task.",
+    "tasks": [
+      {
+        "name": "adaptive-rejection-sampler",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "adaptive-rejection-sampler",
+        "digest": "sha256:c04e2b9c8a3c4f1a000562a48bb2b79ad15ec84bbecb3873f7e4e80cf0c9b761"
+      },
+      {
+        "name": "bn-fit-modify",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "bn-fit-modify",
+        "digest": "sha256:e9864a39a4a5fad65f0e9db2fabeb9d58c7e8c7b0bbdd8190153d2995b0d7d03"
+      },
+      {
+        "name": "break-filter-js-from-html",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "break-filter-js-from-html",
+        "digest": "sha256:38f4d1a815e4d9e906dbabf169a24c34f151b44535c4335c9ea8e0edfce24f3a"
+      },
+      {
+        "name": "build-cython-ext",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "build-cython-ext",
+        "digest": "sha256:bcf3647beb4da3b2cfb64a69d5708350d0f81f6f4362e2b1f90c99be7ffd204c"
+      },
+      {
+        "name": "build-pmars",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "build-pmars",
+        "digest": "sha256:702db0678d8ce8ed92608ef5917ec1e5fa6133d1740a7bccc83cb94481acc7ab"
+      },
+      {
+        "name": "build-pov-ray",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "build-pov-ray",
+        "digest": "sha256:ecfda23f084ffeb46ea447724941da84359564b31ef3d9fd423b700b082e9b31"
+      },
+      {
+        "name": "caffe-cifar-10",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "caffe-cifar-10",
+        "digest": "sha256:5d309059972bb13204acac737d7794723d97c7b64e8992e9f96c13c3ad00b26e"
+      },
+      {
+        "name": "cancel-async-tasks",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "cancel-async-tasks",
+        "digest": "sha256:cb7ee0245455089b655a4787a12a1cc23c3307048ab844a7608769988d6729df"
+      },
+      {
+        "name": "chess-best-move",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "chess-best-move",
+        "digest": "sha256:3f0b111cc45292e43dc71f037e04e356cc7e9d7a5a0fb033e28395cb3763792c"
+      },
+      {
+        "name": "circuit-fibsqrt",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "circuit-fibsqrt",
+        "digest": "sha256:59b00f89a58b1c671dcb4c410a2d95681ee479c2982de44bfd9b5e63ba499bff"
+      },
+      {
+        "name": "cobol-modernization",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "cobol-modernization",
+        "digest": "sha256:d6c02ae821e9eeac864fb3d8d1d85c06a172671ecc37a2bf77f1bf73da26d5b6"
+      },
+      {
+        "name": "code-from-image",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "code-from-image",
+        "digest": "sha256:51e57e7cca2ad79ff2b20fcfba74a04ec8f7eeb1b4918d0db5bf2df04c964032"
+      },
+      {
+        "name": "compile-compcert",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "compile-compcert",
+        "digest": "sha256:94d3d79986751772f4edd0a8070409b5d0465f2e7048c41dd216f1c460c3ca20"
+      },
+      {
+        "name": "configure-git-webserver",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "configure-git-webserver",
+        "digest": "sha256:7f8555501bdeeee5c63494883320177fac9b46423d895f4b61eae0338d6ee862"
+      },
+      {
+        "name": "constraints-scheduling",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "constraints-scheduling",
+        "digest": "sha256:12fedf27bc0ad2970e65182074c10b47d4e625fb8c1762ac6fa8ae843f4c8b6a"
+      },
+      {
+        "name": "count-dataset-tokens",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "count-dataset-tokens",
+        "digest": "sha256:ad6ffc59c87e158e9b9403a093149d2af44b6db478769d02060e6f7f76f310be"
+      },
+      {
+        "name": "crack-7z-hash",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "crack-7z-hash",
+        "digest": "sha256:5fad795c73b00934a59845122f694a867130bbdaae26776e61afa6c107895fe0"
+      },
+      {
+        "name": "custom-memory-heap-crash",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "custom-memory-heap-crash",
+        "digest": "sha256:994dac52fbf8bdbdad0b32ea9842a882a36321bcf471d6399a5d2e1d34ec0efd"
+      },
+      {
+        "name": "db-wal-recovery",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "db-wal-recovery",
+        "digest": "sha256:a7f159fd464361b5faa543f7859582488c976274eb27c3b462fd41537e3968df"
+      },
+      {
+        "name": "distribution-search",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "distribution-search",
+        "digest": "sha256:690f1371bbb1f8f0286484e1717fd0090aba12ce7fcd42a2271cb5863c0ed9b0"
+      },
+      {
+        "name": "dna-assembly",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "dna-assembly",
+        "digest": "sha256:cd4d13deb72c243bba237662b3a3f8062905309d65b0ee356b00b4d2c11dc4e6"
+      },
+      {
+        "name": "dna-insert",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "dna-insert",
+        "digest": "sha256:a4c6ff26910defdb31a821e17f25894fb87d5a9acae6d7ff65cdc11106e463af"
+      },
+      {
+        "name": "extract-elf",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "extract-elf",
+        "digest": "sha256:70cf5665d538617e8a65c4189df785dad03a8c1cad3e2413070900680c304b05"
+      },
+      {
+        "name": "extract-moves-from-video",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "extract-moves-from-video",
+        "digest": "sha256:6578b1467b99202429dba83be1f8991d746bae8bc38e4ea001e8a24bc9acf5ff"
+      },
+      {
+        "name": "feal-differential-cryptanalysis",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "feal-differential-cryptanalysis",
+        "digest": "sha256:ef395a445218d03c8c07ffcddd4df3cc840a79b1ce8d83a1dfae6bff29e13cbc"
+      },
+      {
+        "name": "feal-linear-cryptanalysis",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "feal-linear-cryptanalysis",
+        "digest": "sha256:c77e63ea7e77ad15c15dd2336c8d2b11265ec16ca94fee41e423a60963a2bd40"
+      },
+      {
+        "name": "filter-js-from-html",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "filter-js-from-html",
+        "digest": "sha256:94b3158d7b3c4defdfa50260791fb9e7b8dbac703f27783bd2c302b7cc8d655a"
+      },
+      {
+        "name": "financial-document-processor",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "financial-document-processor",
+        "digest": "sha256:36acf64d20290abdd5b3c95f8af7d9a62902c34bcdae1a24bb2fbb58264cb2ce"
+      },
+      {
+        "name": "fix-code-vulnerability",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "fix-code-vulnerability",
+        "digest": "sha256:ce5f9cb6d630b802c6a5aba66db013840eea6b53a347fb32f378a87bf7b65cfc"
+      },
+      {
+        "name": "fix-git",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "fix-git",
+        "digest": "sha256:945e3d8717c66b441197cf86e7301098b6b843dd87ebe57fd935b2b2246242a1"
+      },
+      {
+        "name": "fix-ocaml-gc",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "fix-ocaml-gc",
+        "digest": "sha256:c24b4ac2547cb517f162aabb6bbdd2a09b443b2816b06d0119b5eafbba6688f6"
+      },
+      {
+        "name": "gcode-to-text",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "gcode-to-text",
+        "digest": "sha256:a89191d2820611fb6b4dbf947163061a253f59bc6104bcb3971b17736966573e"
+      },
+      {
+        "name": "git-leak-recovery",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "git-leak-recovery",
+        "digest": "sha256:b3c4601fd34c9d75582302f5ac44ed773cfd9fbfc12e5bdea3737ae510312f47"
+      },
+      {
+        "name": "git-multibranch",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "git-multibranch",
+        "digest": "sha256:9e2fe61190fb08ecfdd6226eff1a9aa12823d0876079a5ea144452937ff6299c"
+      },
+      {
+        "name": "gpt2-codegolf",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "gpt2-codegolf",
+        "digest": "sha256:fc1bab77badedd35fd59e12d64fef106e1701e35a52004f43ec87f120533675d"
+      },
+      {
+        "name": "headless-terminal",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "headless-terminal",
+        "digest": "sha256:eb73e457eac4ca250ffd064acf112efe180674af9f1e97b22fcf99d9b582bb98"
+      },
+      {
+        "name": "hf-model-inference",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "hf-model-inference",
+        "digest": "sha256:35a3e30c5ce6b1b63ebded1df4c4732ccc3161615cfc4c153006359a1d800a2d"
+      },
+      {
+        "name": "install-windows-3.11",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "install-windows-3.11",
+        "digest": "sha256:4056cd6d2a239b1c0a5b478d87d41e902da041f900f0f1ffdb5138fdb148b6d2"
+      },
+      {
+        "name": "kv-store-grpc",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "kv-store-grpc",
+        "digest": "sha256:3e767442dc99c1a35fcab5b10611a8a15c6d89890cc923964055519ac8b3dfb3"
+      },
+      {
+        "name": "large-scale-text-editing",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "large-scale-text-editing",
+        "digest": "sha256:8a111e3d7aba9e289d8764638f00477964559d8427b3cfa3b5666c79b9df9f72"
+      },
+      {
+        "name": "largest-eigenval",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "largest-eigenval",
+        "digest": "sha256:82a41b6d71a7259fee28ee861de5507dc932a9efcae5ebf5f6a0d0fd8e99b714"
+      },
+      {
+        "name": "llm-inference-batching-scheduler",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "llm-inference-batching-scheduler",
+        "digest": "sha256:07a069d4b120dadcd1e916b24c5f6b99a816e5c1dbf44075652053c0a6b693e4"
+      },
+      {
+        "name": "log-summary-date-ranges",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "log-summary-date-ranges",
+        "digest": "sha256:c5bbd63c5053412c858da9bbba8bf20ca8ed51365a9b362275ee28c6caf36628"
+      },
+      {
+        "name": "mailman",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "mailman",
+        "digest": "sha256:5a1c894722bbd8d4dced0c37abb59dfd1240a27c09da6e6e339c35789faac0ee"
+      },
+      {
+        "name": "make-doom-for-mips",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "make-doom-for-mips",
+        "digest": "sha256:74f8306d6ad8851a603cc9bb7a810fd38e1d88a482e3a8465d56fe0917defc5f"
+      },
+      {
+        "name": "make-mips-interpreter",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "make-mips-interpreter",
+        "digest": "sha256:bfaaea83e18af8aed1b54a296e253b819e9c5d6503c7cefec31dbe6aa32aac6c"
+      },
+      {
+        "name": "mcmc-sampling-stan",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "mcmc-sampling-stan",
+        "digest": "sha256:c5823fb5157f4f386b2ae484ec516f2227f0414e878b5a9f07ef032f04095602"
+      },
+      {
+        "name": "merge-diff-arc-agi-task",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "merge-diff-arc-agi-task",
+        "digest": "sha256:4e873e22ba69953abc37939ab26bd87e9d3cbefc56030f742160b9404850455e"
+      },
+      {
+        "name": "model-extraction-relu-logits",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "model-extraction-relu-logits",
+        "digest": "sha256:1e5e5b7fd83fff4e3c2831f9b71868f7ce7e764b4774802d946d834c76885d87"
+      },
+      {
+        "name": "modernize-scientific-stack",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "modernize-scientific-stack",
+        "digest": "sha256:100d99b524e118aa59dfd1af74c77133db71bc04d3afd8b8105eae562058e3cf"
+      },
+      {
+        "name": "mteb-leaderboard",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "mteb-leaderboard",
+        "digest": "sha256:0d27ecec2836d2599738cde961aa7e7c5e635637c90fec729644e26bee0cb2a3"
+      },
+      {
+        "name": "mteb-retrieve",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "mteb-retrieve",
+        "digest": "sha256:e1ce9179f24c78fc61547cccf69b823202348fb49744860a3bc47f1919647fb2"
+      },
+      {
+        "name": "multi-source-data-merger",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "multi-source-data-merger",
+        "digest": "sha256:3ff4c9e705d5ec205ce0cdc625d45b4dc3cdc016fd03cf6cd479843ee46de367"
+      },
+      {
+        "name": "nginx-request-logging",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "nginx-request-logging",
+        "digest": "sha256:65e9a219da81f97d67799e891ac5cc4608afd7cdb7a79c41113b638ceffc45a4"
+      },
+      {
+        "name": "openssl-selfsigned-cert",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "openssl-selfsigned-cert",
+        "digest": "sha256:96d7317da1cb825084b5d0f48900b2c1c5d81d8cbb838a57e2d64dfc4e033ca7"
+      },
+      {
+        "name": "overfull-hbox",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "overfull-hbox",
+        "digest": "sha256:f8b8c1f09ce9c67450070aa6243debc17fb0ebe9d6b814b1723f39f4dac1c3be"
+      },
+      {
+        "name": "password-recovery",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "password-recovery",
+        "digest": "sha256:6bee8637e0d880262f93456554ae811802abfd2badc558cdeba9db16ee7c6f19"
+      },
+      {
+        "name": "path-tracing",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "path-tracing",
+        "digest": "sha256:a025a5d8800dc53581e2b28ec452fecb879e89c4ce9b88a0881af6697b2e5709"
+      },
+      {
+        "name": "path-tracing-reverse",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "path-tracing-reverse",
+        "digest": "sha256:0379f466143da64dad7dd4b15789ad7d3e68fc702d4b153e5a1bf678c6019626"
+      },
+      {
+        "name": "polyglot-c-py",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "polyglot-c-py",
+        "digest": "sha256:d488966719cab170e8e7094223c40ec018b2fa0d4e5f851da3e3f317d60a4c7e"
+      },
+      {
+        "name": "polyglot-rust-c",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "polyglot-rust-c",
+        "digest": "sha256:6f645c6f5f80b866b25cc7a5c14eee8d987fc65c1c283e788936f0616f191510"
+      },
+      {
+        "name": "portfolio-optimization",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "portfolio-optimization",
+        "digest": "sha256:5ad9bc3e585448fa89db2d5a49a26b2847a1a05d33e885a8de3580bbc68943ae"
+      },
+      {
+        "name": "protein-assembly",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "protein-assembly",
+        "digest": "sha256:64762f79560bb6b48a921ee2335bf4a996a21c53e9089a7ba0e456e76ab64963"
+      },
+      {
+        "name": "prove-plus-comm",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "prove-plus-comm",
+        "digest": "sha256:8bdfcacc6ea5dd989352aeb2701003311d72d323c006cf64f2fd715ebeae09d0"
+      },
+      {
+        "name": "pypi-server",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "pypi-server",
+        "digest": "sha256:9b262ccb40a05b83e1fc9f15133da6e89416963d0992d7a3a5a8029e21f3fd1e"
+      },
+      {
+        "name": "pytorch-model-cli",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "pytorch-model-cli",
+        "digest": "sha256:4a9d9af42b8389cd6f8d756dc362cdc76a0bc723d40445bdad45974b8c11b5ed"
+      },
+      {
+        "name": "pytorch-model-recovery",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "pytorch-model-recovery",
+        "digest": "sha256:1b64668a2fd11e467d8ffc9e667acd89d4effa6996b1ef04a74bdaa59f260484"
+      },
+      {
+        "name": "qemu-alpine-ssh",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "qemu-alpine-ssh",
+        "digest": "sha256:06a49d582153be41ae80081431d5e2c926b6c4b14add330e86450b51c84bd623"
+      },
+      {
+        "name": "qemu-startup",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "qemu-startup",
+        "digest": "sha256:61bc2fe4c1683b41dc0d6cdeadcf6162da5394425effdb39324b8f1dad75747a"
+      },
+      {
+        "name": "query-optimize",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "query-optimize",
+        "digest": "sha256:5c083f8e103ae4606bafe1b58f5010a568d1bf451788431a9cd94adf4209962c"
+      },
+      {
+        "name": "raman-fitting",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "raman-fitting",
+        "digest": "sha256:8b86b43545e7a9592474a9a6a4d914ba383fc6ca516d939de441bcf866ab2715"
+      },
+      {
+        "name": "regex-chess",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "regex-chess",
+        "digest": "sha256:e8cfea76b29a6a14bc29fcb641cf95a260eb8bdea89df2b3b1efdadd2a3fbff5"
+      },
+      {
+        "name": "regex-log",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "regex-log",
+        "digest": "sha256:975e71d4433ed1ccfa4ec7ec1305dd26dd75d6d1420f87d778fbcd2937dd5c9d"
+      },
+      {
+        "name": "reshard-c4-data",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "reshard-c4-data",
+        "digest": "sha256:bd7c6642681cc0132e8954c36abb565a12299f19bd5ec385896bf36491f5c3e3"
+      },
+      {
+        "name": "rstan-to-pystan",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "rstan-to-pystan",
+        "digest": "sha256:c29a4f0522c92302b8bae29505f944885e92b5d96202c9c7050a0916bb5e49a3"
+      },
+      {
+        "name": "sam-cell-seg",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "sam-cell-seg",
+        "digest": "sha256:d7940edab3bc888a9da911ee569cee842c04658f9d23bfb973ebfb3ff9a87b36"
+      },
+      {
+        "name": "sanitize-git-repo",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "sanitize-git-repo",
+        "digest": "sha256:6e8e4208e9587295624f399ffecf4a509527b0d89b62ce8b5af842f1e937d197"
+      },
+      {
+        "name": "schemelike-metacircular-eval",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "schemelike-metacircular-eval",
+        "digest": "sha256:c2d1551c0ae4adc02c315f547105ce8951879519cfa5e3b254af0019d4517463"
+      },
+      {
+        "name": "sparql-university",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "sparql-university",
+        "digest": "sha256:97c4d2f5870e2e6cd2fed637677648361d37dc5836dac47ec5ae8331884a3796"
+      },
+      {
+        "name": "sqlite-db-truncate",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "sqlite-db-truncate",
+        "digest": "sha256:c2f59d7f68f1fa6951e90ee1e40c5ee39bc099c13118cdec00388804325b7188"
+      },
+      {
+        "name": "sqlite-with-gcov",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "sqlite-with-gcov",
+        "digest": "sha256:5fc66a18be506062cb2aeecb574892eff6b90b1c4dcbc0dea41864c58c7fe2f3"
+      },
+      {
+        "name": "torch-pipeline-parallelism",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "torch-pipeline-parallelism",
+        "digest": "sha256:5e686bcdada81d5cec389d4b9a1b2a9189036a6469cebafa8079f54307fc781e"
+      },
+      {
+        "name": "torch-tensor-parallelism",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "torch-tensor-parallelism",
+        "digest": "sha256:7bcd439b6556693f430c9342bcf567f4a244684e2cac91da939bd392524fa2c9"
+      },
+      {
+        "name": "train-fasttext",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "train-fasttext",
+        "digest": "sha256:51c147764ce22c8d9d3bd48bff12d955b6db68bd5ccb89ca530ac6af66fc9526"
+      },
+      {
+        "name": "tune-mjcf",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "tune-mjcf",
+        "digest": "sha256:7e91d8619d1393035ca0f5d6b35291ebadcebb3ecc32cf932ec792002e6c78bd"
+      },
+      {
+        "name": "video-processing",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "video-processing",
+        "digest": "sha256:bf58b0e017a17866bceca0551254554c18c667ded47971b12b4d0e4e7ae3ae14"
+      },
+      {
+        "name": "vulnerable-secret",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "vulnerable-secret",
+        "digest": "sha256:eb88a5dbe59cbd27d14cb6cfe7057c780729a4d65dd65ddfb10bd4a792c9a180"
+      },
+      {
+        "name": "winning-avg-corewars",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "winning-avg-corewars",
+        "digest": "sha256:b730b0e377914f51bfee804e92d5574807aa60c4b9117e1269f431cb26d3e883"
+      },
+      {
+        "name": "write-compressor",
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "write-compressor",
+        "digest": "sha256:65c597455ad17a4e6ee94aaf4d52c148ae2a896e68d18db873a199c2b9909900"
+      }
+    ]
+  },
+  {
+    "name": "terminal-bench",
+    "version": "4.1",
+    "git_tag": "v4.1.0",
+    "description": "Terminal-Bench 4.1: 66 tasks pinned to the v4.1.0 release, with a content digest per task. Task compatibility is checked when loading each task.",
+    "tasks": [
+      {
+        "name": "atrx-vep-crispr",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/atrx-vep-crispr",
+        "digest": "sha256:54bf299acf989f71c40a2ee91e29f0746d7e8553f479c5c7e97cbd072fcf9c69"
+      },
+      {
+        "name": "batched-eval-parity",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/batched-eval-parity",
+        "digest": "sha256:407abd8f5a60d33a9f25396ca3a779aa5231694e95a53e48dda82ba8e8f8dba8"
+      },
+      {
+        "name": "biped-contact-dynamics",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/biped-contact-dynamics",
+        "digest": "sha256:c855fc005fd80a1405625768ef8700e4cb6ad441f704dcb8c84f769815754bc0"
+      },
+      {
+        "name": "bun-sourcemap-leak",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/bun-sourcemap-leak",
+        "digest": "sha256:dd74b36b7439267b67f27dc6fd1e45ef13d2aa157d3619c3e57c98e1fd0fb781"
+      },
+      {
+        "name": "cad-model",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/cad-model",
+        "digest": "sha256:3e08ae7a46c2a0814e15dd734fa006c92f01b4375ac723910734d803a987d316"
+      },
+      {
+        "name": "cargo-flight-dispatch",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/cargo-flight-dispatch",
+        "digest": "sha256:6a3acf7bed798cd384bccef3fd94a740a324b40e4aa9a73fe70146a7e2a9ab67"
+      },
+      {
+        "name": "coq-block-bound",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/coq-block-bound",
+        "digest": "sha256:e75187d35170f7e1e10e36c88816a7e4c6af2b9eea44ba6766a37a4273a07a1d"
+      },
+      {
+        "name": "ctr-optimization",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/ctr-optimization",
+        "digest": "sha256:fbb67752c95a4f5134d4bd13fa4bde6a4a09d0b9c842da42a2d1a9388280dd81"
+      },
+      {
+        "name": "cumulative-layout-shift",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/cumulative-layout-shift",
+        "digest": "sha256:6408e51b2218c0ba4ce9b673b4b65ef6b7b4d4ae3d8d19abdd22f30e5b681e16"
+      },
+      {
+        "name": "data-anonymization",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/data-anonymization",
+        "digest": "sha256:bb4a84d61b12481e4b43937495b718a8eb332cc4645b03a46e1febc26802c21f"
+      },
+      {
+        "name": "distributed-dedup",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/distributed-dedup",
+        "digest": "sha256:047edd5d102851532f9d8feb7094b9c431a6b70204de98de94a3862e692aace6"
+      },
+      {
+        "name": "embedding-drift-monitor",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/embedding-drift-monitor",
+        "digest": "sha256:0685d83fc641a52c4783f64902a8d9e4f2bf4321aac3d8d462002d7d6e5ce4bd"
+      },
+      {
+        "name": "fin-saccr-rwa",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/fin-saccr-rwa",
+        "digest": "sha256:892d4a4474c7e97e7ab0f7f8066c599d640e93554e9c3719b0d3678b9641a795"
+      },
+      {
+        "name": "foodstuff-beta-activity",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/foodstuff-beta-activity",
+        "digest": "sha256:4b7694559aad13abaa854dfd5e1357a6907e7b2d1ddd925bcaf80aff5082317a"
+      },
+      {
+        "name": "formal-crypto",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/formal-crypto",
+        "digest": "sha256:73bf974af6b934c0d003c520712f1869a227d50ce40059973a07d1a3a591b297"
+      },
+      {
+        "name": "fp8-rmsnorm-gemm",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/fp8-rmsnorm-gemm",
+        "digest": "sha256:4db90897a9c1662137a8ecc4372cccd0906de7f60caa5687bd90251e2dcec8ed"
+      },
+      {
+        "name": "freecad-impeller",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/freecad-impeller",
+        "digest": "sha256:323bd695bb3d183e8bcb4500fc9020f3935a80e1c9d513c12cb4659265e0319d"
+      },
+      {
+        "name": "freecad-platform-drawing",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/freecad-platform-drawing",
+        "digest": "sha256:3d8f77fecea0b475b8b8672658152b7f38b61ad19a496d1139e7728630f0b6e7"
+      },
+      {
+        "name": "freecad-spring-clip",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/freecad-spring-clip",
+        "digest": "sha256:1eed0e6a0365127fcc8425727ec025ec0b35832d215b843adbd63514c7113056"
+      },
+      {
+        "name": "freight-dispatch-shift",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/freight-dispatch-shift",
+        "digest": "sha256:21b4e42f2623b9d64303ed8621c7caf8b268fb7a799e997252c83baeec0b307e"
+      },
+      {
+        "name": "glycan-ms2-elucidation",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/glycan-ms2-elucidation",
+        "digest": "sha256:54f9299ce02b768d184624550655516a1ece70031dfa39a77b83b52c5cc0e727"
+      },
+      {
+        "name": "gsea-proteomics",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/gsea-proteomics",
+        "digest": "sha256:eb71484136da553ccc7108c2e83b2aa71448f89c37909f2db5b3f1a44192a06d"
+      },
+      {
+        "name": "heat-pump-warranty",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/heat-pump-warranty",
+        "digest": "sha256:490e03ad3da39556c6c0c3cb1d5388e32b62c18c7df2338f537a54db166dfa6f"
+      },
+      {
+        "name": "hof-topology-interpenetration",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/hof-topology-interpenetration",
+        "digest": "sha256:5a31d9cbd665add657abb0cf317181836be56bf91c0cfa3e834d44110c5f13bc"
+      },
+      {
+        "name": "html-js-filter",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/html-js-filter",
+        "digest": "sha256:5038449368d619e6cddd368d53b2f7bf34aea8365259babf9aab1ec95709991c"
+      },
+      {
+        "name": "interleaved-vigenere",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/interleaved-vigenere",
+        "digest": "sha256:372e673d071a31d23a0d55fa095e5ec2a537adf9d7d111944138bda2e0ba62e1"
+      },
+      {
+        "name": "intrastat-meldung",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/intrastat-meldung",
+        "digest": "sha256:e7d1762aa5c0b0fefb6e887fd4058e6d260a7ebcc20689a27a5d170a4643e80e"
+      },
+      {
+        "name": "jax-speedrun-gpu",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/jax-speedrun-gpu",
+        "digest": "sha256:e88d5811e90a25cb0c725cdad1d86afbc20360e59f872925d7c6db846ca7825a"
+      },
+      {
+        "name": "ks-solver-cpp",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/ks-solver-cpp",
+        "digest": "sha256:573847192de08354d4662c33bab43cb7d47d6a7eae960ae4bdf0c15ea474f099"
+      },
+      {
+        "name": "kv-live-surgery",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/kv-live-surgery",
+        "digest": "sha256:ac4f9e31623478af6bf40c9dc9d1ee196d2a4d4362bac2a3249cc13179424149"
+      },
+      {
+        "name": "lake-temp-glm",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/lake-temp-glm",
+        "digest": "sha256:229390008c79c75cf6d00af772c0fcb335faafbdfd9b478967141b5ae35f0fb9"
+      },
+      {
+        "name": "layout-config-recreation",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/layout-config-recreation",
+        "digest": "sha256:31e98d618cd2f089f4d9adb10a05d645abf8b9399a8b99dd447a0bcb9914dfbd"
+      },
+      {
+        "name": "layout-config-recreation2",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/layout-config-recreation2",
+        "digest": "sha256:b7010271e03190a8810b2070861a1b7e7f2bd8f87fe99bb2d3053beb2f5b183b"
+      },
+      {
+        "name": "legacy-utility-triage",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/legacy-utility-triage",
+        "digest": "sha256:5a4d8259992b4b4f89ca1e0aea3ac6c2454ddcbcb8efc2042556f1e5d6e11984"
+      },
+      {
+        "name": "live-database-cutover",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/live-database-cutover",
+        "digest": "sha256:cd312c97fe55955f0f2f82a17b7d793c08b4fa7e127fe74752e71a93fc5e5b86"
+      },
+      {
+        "name": "math-eval-grader",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/math-eval-grader",
+        "digest": "sha256:1bb239dd7f8bd051dff1ac4914d23057616f1766164187d917e8e85961bc46bd"
+      },
+      {
+        "name": "medical-claims-processing",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/medical-claims-processing",
+        "digest": "sha256:37c099639ff741f9f522bf7dfa9fc5667dfab87c64ddc23709011ceee8809a5f"
+      },
+      {
+        "name": "mp-checkpoint-consolidation",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/mp-checkpoint-consolidation",
+        "digest": "sha256:82981612bcb9da6466138015a4d4feb3a8bfe9c84fd0faa03d33058f39c18bb8"
+      },
+      {
+        "name": "music-harmony",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/music-harmony",
+        "digest": "sha256:3698606c2f270df7e6ecb7017e16d330dce8ae5bf5ac46f87f6b67699d7ef519"
+      },
+      {
+        "name": "mvcc-lsm-compaction",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/mvcc-lsm-compaction",
+        "digest": "sha256:dc1dfe4fda431892f05fae8487de5b7d3a4776f046931a2c0911c8679b67e462"
+      },
+      {
+        "name": "nextjs-performance",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/nextjs-performance",
+        "digest": "sha256:479c199603dc0e4c0f2ed2928fce75e092137724f8b162f33c1dc511dc137ce1"
+      },
+      {
+        "name": "ontology-kg-querying",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/ontology-kg-querying",
+        "digest": "sha256:d412802ad7dca15781ce2b5bd6f175dd9407e8cb8f6dbb7bcecbf50b59900743"
+      },
+      {
+        "name": "payments-pipeline-fix",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/payments-pipeline-fix",
+        "digest": "sha256:17a7924e59ee85b0ad4065dc2a27be01c53ca05e4376189d21518c2aadbbcbf5"
+      },
+      {
+        "name": "photonic-waveguide-routing",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/photonic-waveguide-routing",
+        "digest": "sha256:e732b19199366fae9994c1abd8843ef530e0fbe4e44faba19850b335cf10c384"
+      },
+      {
+        "name": "pretrain-shard-corruption",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/pretrain-shard-corruption",
+        "digest": "sha256:97809993b9fd55334a2c55bf3131e0b46972601ccf9458b75f25996ae2d9fad9"
+      },
+      {
+        "name": "production-planning",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/production-planning",
+        "digest": "sha256:1f91b637460082f07f5fb30f7d840dd732c557443b3b2fc463bf99638bb5ca53"
+      },
+      {
+        "name": "protein-autointerp-disulfide",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/protein-autointerp-disulfide",
+        "digest": "sha256:be553f81ccf35a1630bf2852a8a1ee9dc4b1a6aa8ffc9279b50457df827a173a"
+      },
+      {
+        "name": "react-lead-form",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/react-lead-form",
+        "digest": "sha256:91e47916c764f9c4f6b39262da6294f4c1fc5e92c76fbf8b18d243c177ebbfb0"
+      },
+      {
+        "name": "retro-console-soc",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/retro-console-soc",
+        "digest": "sha256:00dccf86836c844b0b1879cbb05380609a462bb988255ebaa16e7eb1666b85b1"
+      },
+      {
+        "name": "risk-scorer-replay",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/risk-scorer-replay",
+        "digest": "sha256:03427bdace10a5ef5facdc8b185686eccc0ff0a25ef7e9e753bfb626a981ac7f"
+      },
+      {
+        "name": "roy-polymorph-cn",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/roy-polymorph-cn",
+        "digest": "sha256:267acea49f3d6081d682e79a187e2583dd55152d0d06c93167ef3766a92d0553"
+      },
+      {
+        "name": "rs-archive-clone",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/rs-archive-clone",
+        "digest": "sha256:9ca3c2abc616f89ade3cea6c77d3b045a12ee8eba5b27c66f16fbe6141f9ff82"
+      },
+      {
+        "name": "satb-audio-transcription",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/satb-audio-transcription",
+        "digest": "sha256:d6b18f7416ec610f85a323bb8cbd6bf245dede9fb7514db8ab2d18a8bdb821b2"
+      },
+      {
+        "name": "session-window-debug",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/session-window-debug",
+        "digest": "sha256:4c22ff5da949aa4858ba37b15a1f0670fb2fff43a766029e6d0600c10ff16ed1"
+      },
+      {
+        "name": "sglang-qwen-burst",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/sglang-qwen-burst",
+        "digest": "sha256:a5f88961127686a43b2d2facc94d50ced7bdbd61bc8257bff3159c48d3be542a"
+      },
+      {
+        "name": "shadow-relay",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/shadow-relay",
+        "digest": "sha256:73a634fe94eb161a3cd6a54c59df7bc1bc4f911a4bb223735d60ba76697bee82"
+      },
+      {
+        "name": "sound-change-cascade",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/sound-change-cascade",
+        "digest": "sha256:0c4ff554d7b82b3177cc580b3739896475617a33ac555fab1d9aa32f9a2bfa0b"
+      },
+      {
+        "name": "takens-embedding-lean",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/takens-embedding-lean",
+        "digest": "sha256:3c14c8857d8d55d6e6464614eb4fefa8626f03738cbeb2da87fc3415e0421ae3"
+      },
+      {
+        "name": "telecom-entity-resolution",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/telecom-entity-resolution",
+        "digest": "sha256:3b36e34293b09520c7a17140f226f84c4e9fdad27d95b9a1b9d2d9ffa278dc90"
+      },
+      {
+        "name": "uefi-bootkit",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/uefi-bootkit",
+        "digest": "sha256:30b3c4ce48714ee76b86d3940359c7a19a538c3360832b58266ae6b0588f76d3"
+      },
+      {
+        "name": "vba-userform-port",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/vba-userform-port",
+        "digest": "sha256:e093f17613ad966db057524b3271440431db2fb9102b39b38bea18e83cbad4b1"
+      },
+      {
+        "name": "vf2-speedup-networkx",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/vf2-speedup-networkx",
+        "digest": "sha256:5629cbf67e2b073e7a6cc0af557bc679329291832a6c4a90454b30bb162c30ce"
+      },
+      {
+        "name": "vllm-deepseek-streaming",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/vllm-deepseek-streaming",
+        "digest": "sha256:442054e882cab566cefdf7e0e64f67b179966375b721ad47fba36edef6899237"
+      },
+      {
+        "name": "vpp-loss-divergence",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/vpp-loss-divergence",
+        "digest": "sha256:0f5e7b7a5d3819c788c7015693f146a2bd463075baffaa7ae07c639f99d74890"
+      },
+      {
+        "name": "wal-recovery-ordering",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/wal-recovery-ordering",
+        "digest": "sha256:f3e09bffd904c6367790907d650f3a10b24da671f3bf423800f7cde86b0388f7"
+      },
+      {
+        "name": "wdm-design",
+        "git_url": "https://github.com/harbor-framework/terminal-bench.git",
+        "git_commit_id": "4070d6cef56a7d20cb5dc98d5e10ada88a6b9440",
+        "path": "tasks/wdm-design",
+        "digest": "sha256:04c02cd09f7c1a7f3accda129d2975c9f9e3fa470a9d65be1f9b8af8eb972bca"
+      }
+    ]
+  },
+  {
+    "name": "gpqa-diamond",
+    "version": "1.0",
+    "description": "GPQA Diamond: 198 graduate-level multiple-choice science questions (Rein et al., 2023; CC BY 4.0), from laude-institute/harbor-datasets pinned to commit 1983ac5c with a content digest per task.",
+    "tasks": [
+      {
+        "name": "0",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/0",
+        "digest": "sha256:48c3693d3053c0e01c9ad1207380c0e5d0af6201a06fe47815b0617ee88d5573"
+      },
+      {
+        "name": "1",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/1",
+        "digest": "sha256:27fd49a25cf275239f660df3d9c4d0558a83beb4209d7ef2c629ee5f0cf0ab4f"
+      },
+      {
+        "name": "2",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/2",
+        "digest": "sha256:3b6fa74625f8d29a67fa05579d543302144fc3b11c48f8ae4a8e00329a31e1c5"
+      },
+      {
+        "name": "3",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/3",
+        "digest": "sha256:d664c4d2a08ebb058d6143d4eb5f00e790d06e5023870d0af63898b0cb7dfa07"
+      },
+      {
+        "name": "4",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/4",
+        "digest": "sha256:02d295adb3cd45a96d6ceac614de0d87c0e5eac7279663f155c94743effb8217"
+      },
+      {
+        "name": "5",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/5",
+        "digest": "sha256:e20ec9feeb2d320514c947fb5df823a6e286f07b71ac33350ff7b16bf75893f2"
+      },
+      {
+        "name": "6",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/6",
+        "digest": "sha256:9ecb6276487c0dbdad3ef65a6d03249d7385633f1c3be33c2d188873529f4b5c"
+      },
+      {
+        "name": "7",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/7",
+        "digest": "sha256:4cfcc16ac78d8735eb31a38ded4abe7c631b817d112199ae9a073053df9bbed7"
+      },
+      {
+        "name": "8",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/8",
+        "digest": "sha256:9081d13fd7d0921007f9aea8375cf01dde4c4b0b267bae9b42773026231f2c94"
+      },
+      {
+        "name": "9",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/9",
+        "digest": "sha256:c710b47d65c324e43a55ee027534d300f354a9533ea50acebbe730d09abaddc3"
+      },
+      {
+        "name": "10",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/10",
+        "digest": "sha256:1a8fdc9076f720ed0387204214461d7ad61c0d541d1ee0ebbb1d5a0710112640"
+      },
+      {
+        "name": "11",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/11",
+        "digest": "sha256:da54974a59c95041ea55fbeeea199c50adacefbc6879b7385384c7cd0f444e5f"
+      },
+      {
+        "name": "12",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/12",
+        "digest": "sha256:06b4662b4d12cda08075134ca93d1ccd07ffab8483740e15f5df8dd3f35b0ebb"
+      },
+      {
+        "name": "13",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/13",
+        "digest": "sha256:41b01785efdfe9e5810876d9698b0cbba9e56ea05bb587b0bcb6cf2ce3d219d6"
+      },
+      {
+        "name": "14",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/14",
+        "digest": "sha256:92d50593eb3ef5f01428d243089b246b1f649a448bc086dac60fe4963d07f801"
+      },
+      {
+        "name": "15",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/15",
+        "digest": "sha256:c3e7d5d315b00cf45be46623d3beb3ea9cc36bf3b6534f8d3b34e3bb726298b2"
+      },
+      {
+        "name": "16",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/16",
+        "digest": "sha256:fe751cb9d31579179d9a2d4e584693f8793135328aece85f2bcdff293eca82ed"
+      },
+      {
+        "name": "17",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/17",
+        "digest": "sha256:82135e359b6c1102c6793aa9691e63dd4fb58ed13a3fa7c9b637baa5da53c2e9"
+      },
+      {
+        "name": "18",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/18",
+        "digest": "sha256:3c5a4606aebbd71502fc3d35ed5755029a1b63b9f7f45def882a7ad10072e368"
+      },
+      {
+        "name": "19",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/19",
+        "digest": "sha256:34c1be45132c4f87d65da37268476323d73e8c19896f0e305b7eb4ebf4ad1d5d"
+      },
+      {
+        "name": "20",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/20",
+        "digest": "sha256:275055cf6cbf54076c5c2e8ca39e92c8da7514cd3aed248f0c8d6f7c2c7b6b1c"
+      },
+      {
+        "name": "21",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/21",
+        "digest": "sha256:e5235151893226888363483324b229daa3f485f4fff5c2084ea32dc8365aa363"
+      },
+      {
+        "name": "22",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/22",
+        "digest": "sha256:bd9e091292d67ccc2a6884ef78ad65a650895e324a9a7245188821148dd2803c"
+      },
+      {
+        "name": "23",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/23",
+        "digest": "sha256:34f2ef500c2723690e710d60203a01a2395f553c04012f5ad606b3e1f06b95c3"
+      },
+      {
+        "name": "24",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/24",
+        "digest": "sha256:82e3b05ff973627589ba576d542bef387e4f6a64bdb036617c1bc8aa6b17368b"
+      },
+      {
+        "name": "25",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/25",
+        "digest": "sha256:36f4a0d2b91c3656111667f2f646bc564c22a41a04c4704b8beee9e0b19fea6b"
+      },
+      {
+        "name": "26",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/26",
+        "digest": "sha256:33eb4dc5e11e90fdbcf356d5af6cb1ee4a6113331a65f3d9f37bdd0ec1f80c6c"
+      },
+      {
+        "name": "27",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/27",
+        "digest": "sha256:b8d91b2628dabb79b85779acf840ff5acd8f353f82313e6b30dd6761f84f8615"
+      },
+      {
+        "name": "28",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/28",
+        "digest": "sha256:20432c8bae516a9f7815fbafbec00c6ce18f7b0136128fd95ac953e26bd8c780"
+      },
+      {
+        "name": "29",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/29",
+        "digest": "sha256:765b61e58d8061236d68e49e7c4635004b012476c422cbe7712fd5dec97c142b"
+      },
+      {
+        "name": "30",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/30",
+        "digest": "sha256:be84dac96c57a4160dea997fa611bd4f3e5358c90916c5a88847417e681e0ace"
+      },
+      {
+        "name": "31",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/31",
+        "digest": "sha256:337eeab1b5676d8c6f135689328259d02ff45da516bd2784a55eb2686f1199d2"
+      },
+      {
+        "name": "32",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/32",
+        "digest": "sha256:9af76686e05c98bc156784387a6df9aaf7a1e2cf188c231b0398e8611be2461a"
+      },
+      {
+        "name": "33",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/33",
+        "digest": "sha256:f94f3d7a92e793994b372e15dfd84cc31b2eab8ae611960518deb67d2759bb8a"
+      },
+      {
+        "name": "34",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/34",
+        "digest": "sha256:c86a92f8bb0bbfe60dbc699d7968b5a5102a8c53f2193fe7cbc9a70b7702016a"
+      },
+      {
+        "name": "35",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/35",
+        "digest": "sha256:c796d7ce418ad2479a965b15e35d840beac3729b09ea008b56b9ddbc68097d1a"
+      },
+      {
+        "name": "36",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/36",
+        "digest": "sha256:4aa6cbfe04188161e8feb253ac073b094428b5e6a26b762cbc86e0591859aef5"
+      },
+      {
+        "name": "37",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/37",
+        "digest": "sha256:9880aee514f81772be5c940175bf6c1842490c8b8a940b0a9398aa8c9a63ae14"
+      },
+      {
+        "name": "38",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/38",
+        "digest": "sha256:6c17db766a898524b3fa74b12f116f61e8db37bc12f3ab5b48f93987569e106a"
+      },
+      {
+        "name": "39",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/39",
+        "digest": "sha256:8435c84f609e6c1903114da7c3449a60f8b16589e0b61d2509062704c367a9d4"
+      },
+      {
+        "name": "40",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/40",
+        "digest": "sha256:983048f1d4dfc89b499543711d2f9ac87f6a2a76d007b62eefd281b3cbb9f348"
+      },
+      {
+        "name": "41",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/41",
+        "digest": "sha256:302181b5315c34153adae22c03076154f318d7c684f2776ccb49e383c15feaee"
+      },
+      {
+        "name": "42",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/42",
+        "digest": "sha256:5ce813c13fe5d201467c26fdc4d0fb64946903a060cfa89dbb4aa787a97e98bc"
+      },
+      {
+        "name": "43",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/43",
+        "digest": "sha256:e7e8c9b693eb7c1b9e6e39d3992ec4135626bbab0ecc116e8d144c74495aab46"
+      },
+      {
+        "name": "44",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/44",
+        "digest": "sha256:e2ff8416a60945257d4810ee72e831c6e725d331ec0e5d5a2735e80e8b465895"
+      },
+      {
+        "name": "45",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/45",
+        "digest": "sha256:f5787c1d60376b0e9469f52274ebfdf93551dc3832d98cf892186e9410bac663"
+      },
+      {
+        "name": "46",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/46",
+        "digest": "sha256:2bdebd3605480fac19574e4e3efdaa3588f6c3dd5c762d4561f2317cc575b024"
+      },
+      {
+        "name": "47",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/47",
+        "digest": "sha256:6c18871a484e73bbce448b28760ff1afa1d86969a9eccffee873fd5533cfd0f3"
+      },
+      {
+        "name": "48",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/48",
+        "digest": "sha256:d11685c7fe8a1ef7c1fe2b5ff76b4e35fd3ad50ffe590d793fcfe23a7197313d"
+      },
+      {
+        "name": "49",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/49",
+        "digest": "sha256:f367c67a849bf089cb184b488bf270e467a0dc9a008d9b04b736908a42636aa4"
+      },
+      {
+        "name": "50",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/50",
+        "digest": "sha256:067899b4d95e6a7d6986ed06d0b923cd08d1c91dd1e8c22e1707ee1e97053ef8"
+      },
+      {
+        "name": "51",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/51",
+        "digest": "sha256:8a2700389368853193e538a0f7902dd5bbdb2497b1760a13a22db7585b7aef90"
+      },
+      {
+        "name": "52",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/52",
+        "digest": "sha256:ffe1f651473b3b6dea86230bfc69c004c5d5a2a7eecc67d8f0d179f0b72926cf"
+      },
+      {
+        "name": "53",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/53",
+        "digest": "sha256:9642e5014b1d28629663a0a411ca8b53170c63d7d02100aeae9bbbe082d97d6d"
+      },
+      {
+        "name": "54",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/54",
+        "digest": "sha256:c3595e1546719960fd073256da340b5f842b4a05fe3550221177dec4ed6174be"
+      },
+      {
+        "name": "55",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/55",
+        "digest": "sha256:8200b5c056d3cc04a2c986a2f82100a3a9f90c251309a98ebb6480444d405cf5"
+      },
+      {
+        "name": "56",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/56",
+        "digest": "sha256:fdffaaf34fb4bef6820d9c2792d1adae5842c4e5194cedd0355e441dcc8ffcf5"
+      },
+      {
+        "name": "57",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/57",
+        "digest": "sha256:bbf03b279d312c3d0bd2da4fd6130aafadc9a73b6f23fbf98e5aef46e9dfbe0e"
+      },
+      {
+        "name": "58",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/58",
+        "digest": "sha256:7ca846167071041db872b54d419597f557a3b927fa65b3ab6213c3901380ffff"
+      },
+      {
+        "name": "59",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/59",
+        "digest": "sha256:4adb3d574f169de7c93f73b88aaec3b65c801e64e472fb4482244a215303a715"
+      },
+      {
+        "name": "60",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/60",
+        "digest": "sha256:2ca0c6af01d57d6d01b499a44c98deb866df486910aafccc0f5ac2ab5664083a"
+      },
+      {
+        "name": "61",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/61",
+        "digest": "sha256:23edd698611bf86a7b6965bfd1694dc5ba02af5c7aec4d3bc59f2762189356bb"
+      },
+      {
+        "name": "62",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/62",
+        "digest": "sha256:c638a8825bb62077fb4b6c5c5619230b88108ff0c94d380561fa3a8119ededec"
+      },
+      {
+        "name": "63",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/63",
+        "digest": "sha256:a771b51873d86fa0cb25d79a564295b548a09bfede5d3aabae5e9b943f82fabc"
+      },
+      {
+        "name": "64",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/64",
+        "digest": "sha256:87abe2898fa6c8b45ae27d18acc6744fed35df51a13b6e4a64984832fa04ac8a"
+      },
+      {
+        "name": "65",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/65",
+        "digest": "sha256:0bbde409230cbb2a967fe63073a0564e559a2e28d20328a1f3c0c402993c2752"
+      },
+      {
+        "name": "66",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/66",
+        "digest": "sha256:80121f4367d9b18d99d46b33e588393a9ce41044074a98f4454a51c7858463bd"
+      },
+      {
+        "name": "67",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/67",
+        "digest": "sha256:a0045c11a59a2b6a74a6d6f05993d7a6c7fa761addeef2c586f63f53b64a15b7"
+      },
+      {
+        "name": "68",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/68",
+        "digest": "sha256:4375cd27ac0a802a3bfc612fac6c9ac41631b123cc27bdf0f401134f67c3cc5d"
+      },
+      {
+        "name": "69",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/69",
+        "digest": "sha256:9e86a88c958c9e643f6196c96f4c5a16e89b9e637c7faa4d7a540f8f61ee40e5"
+      },
+      {
+        "name": "70",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/70",
+        "digest": "sha256:b8fb1ae8a42f701879a69cff5a76a8d05d13b7fff3c52d9ad68b2aa993a94fd9"
+      },
+      {
+        "name": "71",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/71",
+        "digest": "sha256:dd2a50bdeb77d42b949082e2c5df3df2cd7ba0bc2216a6b882d609e9bba9a8e1"
+      },
+      {
+        "name": "72",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/72",
+        "digest": "sha256:3b2a3a80d477012853d32ae13c4efdad2af16cdcf212a67ed744e45337cc69f1"
+      },
+      {
+        "name": "73",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/73",
+        "digest": "sha256:b981695d197ba66fd264c851adc16f675da1ad2c17924f64179c1929702b1a2a"
+      },
+      {
+        "name": "74",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/74",
+        "digest": "sha256:270b3e68dc2fe6cb236c7df6f4ae3b368bc060fe60dfc4945be9cd93571d704e"
+      },
+      {
+        "name": "75",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/75",
+        "digest": "sha256:a63b8976c3d349c3ea24565ee5da513b1d927f11fbcf30f2a18849c25a7489a0"
+      },
+      {
+        "name": "76",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/76",
+        "digest": "sha256:eb41d20e213ccc6ffa934a73c4d26688a6f80b1412802894167d35cdd1663b66"
+      },
+      {
+        "name": "77",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/77",
+        "digest": "sha256:12bb14cbbabb1eb26ec0a755ccd2cd1d86d822a1e07f54922379925f96c33733"
+      },
+      {
+        "name": "78",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/78",
+        "digest": "sha256:678dc084eb3c93e2031ff857c9c1e91ad508a09222d028ca0536becc58d45463"
+      },
+      {
+        "name": "79",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/79",
+        "digest": "sha256:bc15ef119851ed27726036b7b692391d60ddb6c26b556dd86c08b86f7d4f611c"
+      },
+      {
+        "name": "80",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/80",
+        "digest": "sha256:5b9748b556887daac752231e5cdcf07494d5770a7e9c0b2b7f4a7d428820ccc7"
+      },
+      {
+        "name": "81",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/81",
+        "digest": "sha256:a6dcaf2d38857d7915e0539ac473e6bb9e3a2436bed48788858935a889611c89"
+      },
+      {
+        "name": "82",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/82",
+        "digest": "sha256:ffc466a0487c9e23c97a81ad3862f39b84b29fe6de733c3d25dc9b96d5e83b9e"
+      },
+      {
+        "name": "83",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/83",
+        "digest": "sha256:ac2f1eafa24d5e9a71aefc2b70b7906b70091ee24355365e1c47c8fd4ba6cea7"
+      },
+      {
+        "name": "84",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/84",
+        "digest": "sha256:a6bcef6d036d8167480502025d43229bd9b3d0af70ab5383ee857ae3e639f192"
+      },
+      {
+        "name": "85",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/85",
+        "digest": "sha256:50f7aa31c417bd1c90d6a12b1153e548e6c7b68c624fe7e87437ed73d57ed73a"
+      },
+      {
+        "name": "86",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/86",
+        "digest": "sha256:41b92423bea775ea8bcd687580ca6be75d783e8c8341523f3eb60deec1ed4488"
+      },
+      {
+        "name": "87",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/87",
+        "digest": "sha256:4b2929be26e148e442012044869ad3a7268d82542d6f126dcd34ff9639d1d397"
+      },
+      {
+        "name": "88",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/88",
+        "digest": "sha256:ef42602bc2b7a875e97b8b020853c4007abe54040a9a8557cd07ed30b6a77e85"
+      },
+      {
+        "name": "89",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/89",
+        "digest": "sha256:a6273002e0abb9b3e83a9475d920d034f87261c9bc405ef4f842a5db6bc998da"
+      },
+      {
+        "name": "90",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/90",
+        "digest": "sha256:3aed197ab502a20ba1ef875b03357a8dad228f789a5c5e04de5f7463b56efccc"
+      },
+      {
+        "name": "91",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/91",
+        "digest": "sha256:f02d68a50830926d3970345e1fa2712c4db0dd1a8cf1fc08fe5fab2458366cf8"
+      },
+      {
+        "name": "92",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/92",
+        "digest": "sha256:318bf81d0645c5c4f2c72b7a420669384553a1c846a7460d33b0e2b7980db40c"
+      },
+      {
+        "name": "93",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/93",
+        "digest": "sha256:52c73f45559996cd4e4fd14709594c57b416a3944aa8d805453c6a86d8745f9d"
+      },
+      {
+        "name": "94",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/94",
+        "digest": "sha256:78c3a5eaac9492b200988782fc64e4b39afc21250e42af7a589f4836cd63699a"
+      },
+      {
+        "name": "95",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/95",
+        "digest": "sha256:35d7f67e9f57cb20816ffb5de0c75fb85edec97da7b7a0f2f2cf83da39ccce93"
+      },
+      {
+        "name": "96",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/96",
+        "digest": "sha256:26b07843363ef2dde8b2099ac67bdbf029359d5f387bc4210628a874ad63065a"
+      },
+      {
+        "name": "97",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/97",
+        "digest": "sha256:b9fffdbaf0d43e31cf8b754730bd5d8b51816ec0170d69fc095705c510f188ef"
+      },
+      {
+        "name": "98",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/98",
+        "digest": "sha256:6210cbc8edb4682fee3b4d8301a2f9541a901ba1bf5bd0e3a1117292f6ac3486"
+      },
+      {
+        "name": "99",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/99",
+        "digest": "sha256:eb20a688274f41e0eadb36915ad9b01eb68415de461b173f3b15b4ea10a566c6"
+      },
+      {
+        "name": "100",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/100",
+        "digest": "sha256:bff375087d3fe7367d3c7c2881bf011be148653f0e9129476feb40c490d13843"
+      },
+      {
+        "name": "101",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/101",
+        "digest": "sha256:fdd028ed7e863e2cdc5a2c0012c40d27e39d68d9dafac6447097c44bc57d5e43"
+      },
+      {
+        "name": "102",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/102",
+        "digest": "sha256:635e98f1ba985a06b9c7f03eebb9ca1eab6188781045dfbce4c2239b0305692c"
+      },
+      {
+        "name": "103",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/103",
+        "digest": "sha256:b8dcf9c57326b34d18aad970df221889cfbcca74dd64ec020ecfd21a6e1c0ab1"
+      },
+      {
+        "name": "104",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/104",
+        "digest": "sha256:6809a3035a5f033eabd4106ca681496d00c72995ee956941243f4f06be7a48ef"
+      },
+      {
+        "name": "105",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/105",
+        "digest": "sha256:7aefe01736fd7b4133b2dffbd60896379e5fcc9e061c206d9f05cdc61056be03"
+      },
+      {
+        "name": "106",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/106",
+        "digest": "sha256:5cf2be63006ddeb6e190a085fbb44f0a6fbe3e2428e4a2da65babd32790fbf97"
+      },
+      {
+        "name": "107",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/107",
+        "digest": "sha256:adbf685e5262ccacf49eb8b7afbde94aad0844a3b192051eb0ebe99aaa8af433"
+      },
+      {
+        "name": "108",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/108",
+        "digest": "sha256:adb15fdad3d323fc73ddd62ae770c18213ceb53d2f92eeeaae1215e0ad28c231"
+      },
+      {
+        "name": "109",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/109",
+        "digest": "sha256:3e551a513d82fd1fb48b0838550cb16f7b1c646bac2d0890fc5d7e86ba270fdb"
+      },
+      {
+        "name": "110",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/110",
+        "digest": "sha256:fcd17a3c3a222d39a344c250bfc6903e2f6dcade43a8f9a8cabe816e29ae6869"
+      },
+      {
+        "name": "111",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/111",
+        "digest": "sha256:b70e1c42fec21087f52b6deb4a9159825968a98acafbd6a5459cc2cdf05b295b"
+      },
+      {
+        "name": "112",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/112",
+        "digest": "sha256:bb4129299993e94be11f5b8b20d0ee0cce15337bc394f5da7b68c9d44242f64e"
+      },
+      {
+        "name": "113",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/113",
+        "digest": "sha256:9b43c51e708f56633fed2b46dacbade175c6251a9671eefbad586dca391c589b"
+      },
+      {
+        "name": "114",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/114",
+        "digest": "sha256:54ab5cc0b59f3c60771bbfdbfbb8fd41ccaabea2a4d6243e99c916cc4e91eda6"
+      },
+      {
+        "name": "115",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/115",
+        "digest": "sha256:fdabca4705856168a4a8ed98372a24859cfd83bb6625644faccf4978b8269ad8"
+      },
+      {
+        "name": "116",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/116",
+        "digest": "sha256:47340fec632e439d699ed6e47c8ad19cfcabc7f94cb6a2ff181431080fdfa3b9"
+      },
+      {
+        "name": "117",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/117",
+        "digest": "sha256:9bc9a9ba69b68e9133e18dbca934d135c0f6fcf6ac3b9f5b5af7def1f8a0ce4b"
+      },
+      {
+        "name": "118",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/118",
+        "digest": "sha256:1304f2c27b164488a5936c5f4e3e433735c8af99f1513c6d03068c870615ac55"
+      },
+      {
+        "name": "119",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/119",
+        "digest": "sha256:65d96d149ff8bb9eed2591c0b3c10d330fc37d6d340b3601c0602ce00f6bf5fe"
+      },
+      {
+        "name": "120",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/120",
+        "digest": "sha256:0df37669102f2955cdf56f7d90031edcffbcc8a108735aca639ab4fbcd6561e2"
+      },
+      {
+        "name": "121",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/121",
+        "digest": "sha256:932127f71afc4d3d0bfae0c3cc86e5204ded7a45b6b9ba60613b33f12bd4073d"
+      },
+      {
+        "name": "122",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/122",
+        "digest": "sha256:07b48fbf48b2738a2d115cb9fce04700851221fe8c147cfc120a782584b52a2a"
+      },
+      {
+        "name": "123",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/123",
+        "digest": "sha256:1ff5a406fdb7320032887a02a694a7148e734bdcb4e2581bfa1d52e5f0a94b60"
+      },
+      {
+        "name": "124",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/124",
+        "digest": "sha256:c7427306c187a3eb4dd873b0db3464e1ea0f19a97cf0da37b1d309aebaa9c09a"
+      },
+      {
+        "name": "125",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/125",
+        "digest": "sha256:8bdfe45094042c1c22736dbce15e1e3f524141d18fcf9090f1427ee6c5c29ae0"
+      },
+      {
+        "name": "126",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/126",
+        "digest": "sha256:b96caf06974d5868d31ab72a4499de10bde994bbf7ccac1e18e74d3187ac817c"
+      },
+      {
+        "name": "127",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/127",
+        "digest": "sha256:8a351510509a483d611724b7a1b7b8b26b8244dae0415d9544948eb8af07c505"
+      },
+      {
+        "name": "128",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/128",
+        "digest": "sha256:b66f357b8168a5e5c661427ddfa3cc4002d5c5784180d222815cecd5a3a85f2a"
+      },
+      {
+        "name": "129",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/129",
+        "digest": "sha256:9ddc5f3acfd5c9eeb3c024d8b21f60fdcb6f70848939a9ea109cb45c75d20b2f"
+      },
+      {
+        "name": "130",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/130",
+        "digest": "sha256:c60c3577253b7f4fadace34732b7b3c7113679af1de70c6238379c0a83cada4e"
+      },
+      {
+        "name": "131",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/131",
+        "digest": "sha256:87b4d8f4e7bbf87af5448c2387bbae31d4c67a45b3a3a296a57b025adef0170e"
+      },
+      {
+        "name": "132",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/132",
+        "digest": "sha256:b4db3a72276d1e930c976deb5ea3bede77815788b4704a69986985c1e78f9546"
+      },
+      {
+        "name": "133",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/133",
+        "digest": "sha256:4e065657f43dce0d647c80e059be12b9613f9f0bdf193f23d2b8bc5876f6cb81"
+      },
+      {
+        "name": "134",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/134",
+        "digest": "sha256:c5b192d9c7670411443574939541f432982e7316e5d0648c20e427d466b48dd2"
+      },
+      {
+        "name": "135",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/135",
+        "digest": "sha256:0fc6425001c71780cc168dfb1f8c0e75438aa958295befdfa4a1736052fa8d6c"
+      },
+      {
+        "name": "136",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/136",
+        "digest": "sha256:695b5821bc8372baa53d10cea3c64e537e0d8ed9db9e9125ba0e436c25504573"
+      },
+      {
+        "name": "137",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/137",
+        "digest": "sha256:d3d06acc34203e8374cb065242c224d0be89969ed34c1aae0497d3d31f30b96e"
+      },
+      {
+        "name": "138",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/138",
+        "digest": "sha256:d28b8da0a1ea121669553b0335899e4adf4e8b3cae6ed27c1e6043b9588daf45"
+      },
+      {
+        "name": "139",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/139",
+        "digest": "sha256:ce0c383109c1aa95e260aeb0442a7e86fc170ee72276dd22bac5b1029ec65c39"
+      },
+      {
+        "name": "140",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/140",
+        "digest": "sha256:2a3b701d02c8e30418387aaab3060da8851d51ce08381e53c92728803d12b241"
+      },
+      {
+        "name": "141",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/141",
+        "digest": "sha256:4a1057f32c3175009d26acd7b1b2a9a9e1e1d53e0d607be15393d91514d7214e"
+      },
+      {
+        "name": "142",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/142",
+        "digest": "sha256:8e0dd30d0378504cdf7351bee424ac3179e86daff637e1a82ba2677396ef1f95"
+      },
+      {
+        "name": "143",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/143",
+        "digest": "sha256:36dd5df3cc89666f33fd056c08e9683756e62def3ed6570e8ad31064c0d1a1c9"
+      },
+      {
+        "name": "144",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/144",
+        "digest": "sha256:3fb69217e1f15c3077976f2d0ceeb5901af34b18b5f9b9f06a37e958b7ef4282"
+      },
+      {
+        "name": "145",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/145",
+        "digest": "sha256:fb7e2012e92b980869db5cb0b52e4e62f20f1638eea2cb27a2230ec932aff489"
+      },
+      {
+        "name": "146",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/146",
+        "digest": "sha256:6d54ee4787d956c9af1e9fa3161b5a2250e284f1dfd682cebb60fcb5e9453022"
+      },
+      {
+        "name": "147",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/147",
+        "digest": "sha256:d2047a6aef0a79bee180994d58da400f4659d4e2158968b8d6515bb040e9c435"
+      },
+      {
+        "name": "148",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/148",
+        "digest": "sha256:2522bc712ee27dd3e741f39e783d89ce79310454a089dc8af55749fc2d1ced1c"
+      },
+      {
+        "name": "149",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/149",
+        "digest": "sha256:6943070314fd51a82dd51f22f55563fab34ee50ebbafaeb0c6db989ee27cfe38"
+      },
+      {
+        "name": "150",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/150",
+        "digest": "sha256:d38353a8801d145f4bdc5ab641d86997d75e5a9e89c5e2e7a2b308ff1146849b"
+      },
+      {
+        "name": "151",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/151",
+        "digest": "sha256:119dc19327bace1a48b7c0a78178b6ccf1dcbf75c14d8d64ad6d58350dea1f4a"
+      },
+      {
+        "name": "152",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/152",
+        "digest": "sha256:84e3397787b4959c6b5a3203f8b55571baa72cbf9d2f4a57d1be3d2522afe106"
+      },
+      {
+        "name": "153",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/153",
+        "digest": "sha256:a4f60380164b9b93b508222cda5e98a7aa931b73650949bb7d9eaf36d9bdcf61"
+      },
+      {
+        "name": "154",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/154",
+        "digest": "sha256:6480102e3fd5012bed18548cc98a8ac7278a64cb9668af4909a9afb1926c2d3f"
+      },
+      {
+        "name": "155",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/155",
+        "digest": "sha256:b0ade2498e9d22c02a5e3aa19646dc37b1e6bcd5fde14dd3f1069c72a69175b0"
+      },
+      {
+        "name": "156",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/156",
+        "digest": "sha256:c562fc7dab75f2bdada769e5b089c83e259e105a9bf47fd126f5543ca7054e5b"
+      },
+      {
+        "name": "157",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/157",
+        "digest": "sha256:ff0bc90afe321d0caa450ee5f6616211fba092010f92a893afac28574397f878"
+      },
+      {
+        "name": "158",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/158",
+        "digest": "sha256:36b70eb7ee9dde289a17b58c487ba362de93d304209c391c80bd18a1a1de98f1"
+      },
+      {
+        "name": "159",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/159",
+        "digest": "sha256:89a6fabbafd1050497ef28573300d812566d1499c9ec25d286bd34408f858f46"
+      },
+      {
+        "name": "160",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/160",
+        "digest": "sha256:19d8c365f81aedc4bbb700d48f18c3870153b0843f87d8001aa27f6d66651992"
+      },
+      {
+        "name": "161",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/161",
+        "digest": "sha256:3bca3340d767070b2b0a08adff1f8ffe6be396a75c76fbdfceaf0ba1a1d992e3"
+      },
+      {
+        "name": "162",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/162",
+        "digest": "sha256:116dd9b70d92ca16615cbe62b96b515b84bf171cc2411eacd94a8b37f7e8ffd3"
+      },
+      {
+        "name": "163",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/163",
+        "digest": "sha256:f8b7e33246b412ec56cdaa220d69b71e3a3b64f422b84e577db462a6cb7dc9b4"
+      },
+      {
+        "name": "164",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/164",
+        "digest": "sha256:43d6e38918eb856256512add240403cd178bcfda591d2fd0079c097724cd2cd3"
+      },
+      {
+        "name": "165",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/165",
+        "digest": "sha256:a5cf1e5624489fb8eb3f697432ee195db5e337500d66caad9a4ed7ce6d4efe4c"
+      },
+      {
+        "name": "166",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/166",
+        "digest": "sha256:960bc5e0ecfc24fa4d4900d5b746949770ccd449cb2cc0b23369f451eb376354"
+      },
+      {
+        "name": "167",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/167",
+        "digest": "sha256:717362d5efac249bfc34a83352caf44a5dd20732f101ae30c6d8e23cf8720c86"
+      },
+      {
+        "name": "168",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/168",
+        "digest": "sha256:760393adac485a241f4d3557ba1154284aa76d749be4aae6de7e7398f311e3ff"
+      },
+      {
+        "name": "169",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/169",
+        "digest": "sha256:3401a06f4897f5696c2c9a6485743e148d797de2363e90f6682e72f29f3b845a"
+      },
+      {
+        "name": "170",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/170",
+        "digest": "sha256:6477839d6bef11dc8f7f47d50bf7ab06c283b91f577fc0f152d1f27d7da2ef01"
+      },
+      {
+        "name": "171",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/171",
+        "digest": "sha256:34d8058c9c795ae6ee19a5ff6aafece219b408529aa9a5da8166a857cc9b0949"
+      },
+      {
+        "name": "172",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/172",
+        "digest": "sha256:60a1dfd09934c45868ec8da7a273d36b797747227d2bea9248c15426ed0d4da6"
+      },
+      {
+        "name": "173",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/173",
+        "digest": "sha256:419853fa01afb896eea5492272a25d4218f84e2ca0a381a0f58da305c953efd9"
+      },
+      {
+        "name": "174",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/174",
+        "digest": "sha256:b1a78bc0204dbc5643ba3701bf364e74bed0d29ce89fcb7cb339d7e7a3488c0c"
+      },
+      {
+        "name": "175",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/175",
+        "digest": "sha256:fec3ff2b566b12c8838ff8b2e814f27a72a1d5aa2e295bc53c9275b96427b960"
+      },
+      {
+        "name": "176",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/176",
+        "digest": "sha256:90bc77b443d15797b51ea4bff9819ed2412b5e3114336e83e2059ccce4f60c2d"
+      },
+      {
+        "name": "177",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/177",
+        "digest": "sha256:69cce8c0a76b766a641e6c1bd8d2ab30df53af206ba93c7bf89b7f32fb803ab7"
+      },
+      {
+        "name": "178",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/178",
+        "digest": "sha256:06b5322f2bccad37cbc081008c86970cc23f1a3e8debaea9c6def914124814d3"
+      },
+      {
+        "name": "179",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/179",
+        "digest": "sha256:49b2c3d57c7c0b630f5025076b9dca8b01c64a051df3fcd7c3669bdb8aa67b88"
+      },
+      {
+        "name": "180",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/180",
+        "digest": "sha256:48dde05a90fb3ed976313f9fea769d8ea0c00107286ba8052e8732466ee86acc"
+      },
+      {
+        "name": "181",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/181",
+        "digest": "sha256:4e213b7555ab95f1c63641d1e0efca2e1182b02c7903673b1812d7a7d8b6a453"
+      },
+      {
+        "name": "182",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/182",
+        "digest": "sha256:a2c9db5c5a73648df324ca1fe4ffb98d25b1fbaddd09ef5aa98635b012a60e7f"
+      },
+      {
+        "name": "183",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/183",
+        "digest": "sha256:2cbbba2056aa428689b7085c3d394d1ddc5f05f52ad54b4ba22ed1592bdb3738"
+      },
+      {
+        "name": "184",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/184",
+        "digest": "sha256:4b5a0b5ca1e5e8f3d25c10ff95c5edfc82fbe1ebeec5697e82aadbca05eb3b9d"
+      },
+      {
+        "name": "185",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/185",
+        "digest": "sha256:83b0a48c595bd0f1ac49d58004c8a3b377fcee4a9a93b5e17d03fb9cfc3400ee"
+      },
+      {
+        "name": "186",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/186",
+        "digest": "sha256:93af4f0df0cdf674e2af0549d6c62e13fc93d2bce985c6f8c66da3d5f14c89c3"
+      },
+      {
+        "name": "187",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/187",
+        "digest": "sha256:4ce6d48874334678d44cacb9cad06026a8dbb777a4203cac58b072b4194b7ca3"
+      },
+      {
+        "name": "188",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/188",
+        "digest": "sha256:a4ac1cd1f981cdbfd18d3178d28a14f80e28d693607c368006e91fe45bdc66db"
+      },
+      {
+        "name": "189",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/189",
+        "digest": "sha256:0cca62432afde1437e32fd5b9564e38cc1df064a861d0c928141ef740b54f7c7"
+      },
+      {
+        "name": "190",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/190",
+        "digest": "sha256:3f58aa6730f05aeed596eaca8df53d1fec44e5317d16d4a83a071cb528b9e944"
+      },
+      {
+        "name": "191",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/191",
+        "digest": "sha256:35848b63a4708dbd74b19960c14febedf6f772641c66f082b02994b96f6bfd0b"
+      },
+      {
+        "name": "192",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/192",
+        "digest": "sha256:8c12a5be38118b6b27895669a77eb5e9f878b0884c87ec7ab41067021a2dda8c"
+      },
+      {
+        "name": "193",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/193",
+        "digest": "sha256:97b45d896851103bfebc73959e529af5b076b6e6b6c3f14caa647c57bc9dd904"
+      },
+      {
+        "name": "194",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/194",
+        "digest": "sha256:cc577297183e0c38e17149d91fa1cea426504ec32f16879e2225ae965b67846c"
+      },
+      {
+        "name": "195",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/195",
+        "digest": "sha256:05a7bbd7ef4fc51750316036ba7ee6c3bdf34a9ce1201106b11c3e2bebe39021"
+      },
+      {
+        "name": "196",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/196",
+        "digest": "sha256:2da43b088cc5122ee3081065f47b43b67f082107f7d6cdcaf09f07587a9df6eb"
+      },
+      {
+        "name": "197",
+        "git_url": "https://github.com/laude-institute/harbor-datasets.git",
+        "git_commit_id": "1983ac5c4d43f43cb7a9af9f89c54d09025589ec",
+        "path": "datasets/gpqa-diamond/197",
+        "digest": "sha256:90ab02588e285c9a3f979a939b46c623efb5ae8b4d98dc300a8cb4c68314b36f"
+      }
+    ]
+  },
+  {
+    "name": "terminal-bench-science",
+    "version": "0.1",
+    "git_tag": "v0.1.0",
+    "description": "Terminal-Bench-Science 0.1: 70 research tasks in a terminal across the life, physical, earth, mathematical and engineering sciences, pinned to the v0.1.0 release of harbor-framework/terminal-bench-science (Apache-2.0), with a content digest per task.",
+    "tasks": [
+      {
+        "name": "sparse-network-assimilation",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/earth-sciences/atmospheric-sciences/sparse-network-assimilation",
+        "digest": "sha256:72c19d453b1c9063a53661362f415a0d5f64e62f7d6dd3255420a7aee6d91016"
+      },
+      {
+        "name": "hysteretic-aquifer-control",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/earth-sciences/environmental-sciences/hysteretic-aquifer-control",
+        "digest": "sha256:96dc7d7a569e1373a49b915d78a3b129b02b2778f6ab6ea6c05951cc0235aadc"
+      },
+      {
+        "name": "duan-thesis",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/earth-sciences/geosciences/duan-thesis",
+        "digest": "sha256:56bf32fc80f00da14a6c46bb123ca1c5a66c81a7ecc7117592b1c5b93603c57f"
+      },
+      {
+        "name": "hbv-calibration-1",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/earth-sciences/geosciences/hbv-calibration-1",
+        "digest": "sha256:75e7abc1f0b799a34f207332b6768395f12412c6af623dcc56b565261b015900"
+      },
+      {
+        "name": "mendota-ice-phenology",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/earth-sciences/geosciences/mendota-ice-phenology",
+        "digest": "sha256:9cb9d1fe2692b6dcfba50e3dd1043465fcce75c12a37738c04985593e36e654a"
+      },
+      {
+        "name": "stereo-dem-icesat2",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/earth-sciences/geosciences/stereo-dem-icesat2",
+        "digest": "sha256:5de94cb20002b65d4f9874bf42b8c1eead78c48a9b83f56648b5cb7d54acab41"
+      },
+      {
+        "name": "supraglacial-lake-classification",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/earth-sciences/geosciences/supraglacial-lake-classification",
+        "digest": "sha256:bdaa71aa1919ec1cd367a9877c63bf5b712fec6f9d72140a62be737f8fac3dda"
+      },
+      {
+        "name": "masked-spherical-remap",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/earth-sciences/ocean-sciences/masked-spherical-remap",
+        "digest": "sha256:f16a88a98af7e3e7b6d88d51ca2665af3dc2836995236ef75e781bea05e9b7d7"
+      },
+      {
+        "name": "reactor-safety-control",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/engineering-sciences/chemical-engineering/reactor-safety-control",
+        "digest": "sha256:c65a608cb5efa43a89df4d594f82487554cfd689e2c1252a00967221e97f8ded"
+      },
+      {
+        "name": "rolling-shutter-oma",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/engineering-sciences/civil-engineering/rolling-shutter-oma",
+        "digest": "sha256:c5254d409a1cabd38dd7afb37e81e6752af2baf0b134a7d0d1dc8abd7b76659a"
+      },
+      {
+        "name": "microarch-modeling",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/engineering-sciences/electrical-engineering/microarch-modeling",
+        "digest": "sha256:170ab56c1bbd24e180f723f948b2a0f713ed9ca5f8544cceedc31b7d6829306b"
+      },
+      {
+        "name": "navigation-sensor-calibration",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/engineering-sciences/electrical-engineering/navigation-sensor-calibration",
+        "digest": "sha256:ecf7bfc7da69b4723bca452a66094655c06d734c80f95d0ff119dcccbdf3b746"
+      },
+      {
+        "name": "baseline-free-localization",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/engineering-sciences/mechanical-engineering/baseline-free-localization",
+        "digest": "sha256:c05bf18609bf04a81d01d55cbd9c742fed88c217e66fb7e9f335522ec621eaff"
+      },
+      {
+        "name": "guided-wave-localization",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/engineering-sciences/mechanical-engineering/guided-wave-localization",
+        "digest": "sha256:a11be25a80336633fb74843a48c10404049dd2772848649eda060df9d5438123"
+      },
+      {
+        "name": "inelastic-constitutive-discovery",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/engineering-sciences/mechanical-engineering/inelastic-constitutive-discovery",
+        "digest": "sha256:08f3f25c7d7d28a5f5d220f346d1a735674090b8e0f9c1d1c44fc5c153e74ef6"
+      },
+      {
+        "name": "tamp-skill-planning",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/engineering-sciences/mechanical-engineering/tamp-skill-planning",
+        "digest": "sha256:6516e2e53d9559e16b3cd521751ef9f3577df5937da048fd304460b6be272b99"
+      },
+      {
+        "name": "virtual-baseline-localization",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/engineering-sciences/mechanical-engineering/virtual-baseline-localization",
+        "digest": "sha256:d86f9c6df85367c675b41fbfd9d2b2e378a0dd481bc434819db5d699e062c4aa"
+      },
+      {
+        "name": "ambient-rna-correction",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/biology/ambient-rna-correction",
+        "digest": "sha256:349f40898b9db30c71700cb4e5016f73e9f729a830718e8a3db16021b33ee817"
+      },
+      {
+        "name": "betalactam-multimodal-transfer",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/biology/betalactam-multimodal-transfer",
+        "digest": "sha256:c68db9b350117eb3e7476f89cea547058dc589a7c6e32aca924fdffe1a30e8c5"
+      },
+      {
+        "name": "cell-lineage-reconstruction",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/biology/cell-lineage-reconstruction",
+        "digest": "sha256:e23851bec39323a3aedda71b6ca2a10096b132e2196951093dd76bffae7b292e"
+      },
+      {
+        "name": "cilia-segmentation",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/biology/cilia-segmentation",
+        "digest": "sha256:76d22b3f15d85c48bbeb2e94e431c6c8fd8c9217e82d9306541cd987dda8092c"
+      },
+      {
+        "name": "diag-chipseq",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/biology/diag-chipseq",
+        "digest": "sha256:c3b802604efcc74affa1f2dac0c5d9edf9adbcbb19d7800e82aaaa05a8bd4576"
+      },
+      {
+        "name": "genomic-model-ranking",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/biology/genomic-model-ranking",
+        "digest": "sha256:da77f3d47d2420cd4331c8055964315f21faa5f38b000506026d7c76c6a4ce0e"
+      },
+      {
+        "name": "ont-tn-qc",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/biology/ont-tn-qc",
+        "digest": "sha256:328afa7ab7003b9fe484068b761669ac23bea6a53db07e7d70aa15e481afd42e"
+      },
+      {
+        "name": "protein-active-learning",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/biology/protein-active-learning",
+        "digest": "sha256:146008b15fb51bf9b5370045cde7ea372228217228854ed6e0e656f023368f72"
+      },
+      {
+        "name": "animal-reid",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/ecology/animal-reid",
+        "digest": "sha256:4d751f8e5deb38aa7e148e168f8be62c905b9dd15866dc6a42310aa992ce499b"
+      },
+      {
+        "name": "ankle-mri-findings",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/medicine/ankle-mri-findings",
+        "digest": "sha256:e5be1a54450e0bb06627008cda5b77514b7cf6774d7847d4541cfbff324b89e4"
+      },
+      {
+        "name": "clinical-metadata-recovery",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/medicine/clinical-metadata-recovery",
+        "digest": "sha256:1d0ca6b2f23d147dba8bad32fadaab0984ad13f2a0a9b903402cf9d7e628428e"
+      },
+      {
+        "name": "dapi-he-alignment",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/medicine/dapi-he-alignment",
+        "digest": "sha256:e5a2e2d769cb8b947c344a7d9824fdeff3210ec46538e83e8be0d6f404d67f0f"
+      },
+      {
+        "name": "longitudinal-clinical-agent",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/medicine/longitudinal-clinical-agent",
+        "digest": "sha256:5b0fc3851d710b75a1d1bda79c83bce75a0b71be322b049dc23cd13309607f3e"
+      },
+      {
+        "name": "spatial-cell-annotation",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/medicine/spatial-cell-annotation",
+        "digest": "sha256:f0b0704448f2fa9d94d40e1ce325be863eab0aa14ffbed29fbba2d5a09f0f62e"
+      },
+      {
+        "name": "tumor-immune-interface",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/medicine/tumor-immune-interface",
+        "digest": "sha256:6cb6d554457800d849fad1ced80a24f049efd03866f6aae206bc8e89ee947cc5"
+      },
+      {
+        "name": "eeg-erp-recovery",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/neuroscience/eeg-erp-recovery",
+        "digest": "sha256:33c6afa53ae39949f667e3961cfae3ab8ba6447cca81333f83e5522968127239"
+      },
+      {
+        "name": "foraging-cognitive-model",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/neuroscience/foraging-cognitive-model",
+        "digest": "sha256:faab1cbe97a2a7b06132252ee05c55d46193af5f121358e98c5fd75dd58d0354"
+      },
+      {
+        "name": "mri-harmonization",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/neuroscience/mri-harmonization",
+        "digest": "sha256:8014cc922297dc569daa5a9d4427fd5d5ace6becb3942fbc87fdbfdcde181701"
+      },
+      {
+        "name": "qsm-reconstruction",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/life-sciences/neuroscience/qsm-reconstruction",
+        "digest": "sha256:7809d9252470a690971b61ad097270950c06edb12dfdd72500e4508471021a93"
+      },
+      {
+        "name": "amr-poisson-optimize",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/mathematical-sciences/applied-mathematics/amr-poisson-optimize",
+        "digest": "sha256:302eacc9277988f57b7e02944e4d73edd4691184b424a40bf22eb8d935d94916"
+      },
+      {
+        "name": "dna-storage-codec",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/mathematical-sciences/applied-mathematics/dna-storage-codec",
+        "digest": "sha256:ed888750e464270f4cabfc216056e00b86c0d006695b8537b5b96ee86c0d4df9"
+      },
+      {
+        "name": "koopman-mfg-id",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/mathematical-sciences/applied-mathematics/koopman-mfg-id",
+        "digest": "sha256:b07d2b299410edfe94fbdb7db99faba409465b3f7183e5e1167b691cdd78093d"
+      },
+      {
+        "name": "localized-sspd-solver",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/mathematical-sciences/applied-mathematics/localized-sspd-solver",
+        "digest": "sha256:559960e8c831ba844da6aa30d2029a55920421de240f6a3def8f2414e0bb26f3"
+      },
+      {
+        "name": "ode-law-discovery",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/mathematical-sciences/applied-mathematics/ode-law-discovery",
+        "digest": "sha256:268100e1057c2df5e30ccc168cf004495cfc80aec9862eaea179e3e322b90c47"
+      },
+      {
+        "name": "traffic-flux-inversion",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/mathematical-sciences/applied-mathematics/traffic-flux-inversion",
+        "digest": "sha256:4da2c2da7d8041167b5177995d94b912e10cc218d4e10d37f8c08c908d38a936"
+      },
+      {
+        "name": "finite-free-stam",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/mathematical-sciences/formal-mathematics/finite-free-stam",
+        "digest": "sha256:b9bc0f34b3bf0c3221498d8f5cf53e43fae64f9efa0af2489fb066cbedc8554b"
+      },
+      {
+        "name": "gen-turan-paths",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/mathematical-sciences/formal-mathematics/gen-turan-paths",
+        "digest": "sha256:2ab10ec3d96092877f0ba896ba291566caa09b9a2ff0c843e53fc9e743af53ea"
+      },
+      {
+        "name": "onsager-ising-lean",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/mathematical-sciences/formal-mathematics/onsager-ising-lean",
+        "digest": "sha256:7e51abd3ddf6bbe90ad0762133c619f28984b79867217e3c2252846b19cd612f"
+      },
+      {
+        "name": "certified-sparse-regression",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/mathematical-sciences/operations-research/certified-sparse-regression",
+        "digest": "sha256:4f15fde592a6fa264161a97321c7009e711b0e04b77268e2aec75abd6081b3a5"
+      },
+      {
+        "name": "energy-routing",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/mathematical-sciences/operations-research/energy-routing",
+        "digest": "sha256:b5dc6f82f570a168598689d0c5a1be5c32aad3bf501cc95ad7ac0a6a3bb22aaf"
+      },
+      {
+        "name": "linked-cell-suppression",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/mathematical-sciences/operations-research/linked-cell-suppression",
+        "digest": "sha256:fda0ca6687e461573a6076aaf158e7407f77bb940f2c75c7d920ef656a7501f1"
+      },
+      {
+        "name": "noisy-blackbox-optimization",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/mathematical-sciences/operations-research/noisy-blackbox-optimization",
+        "digest": "sha256:84f825da32dcb7b4a189c64467d9dbd74a5ba13415a37472cf773d10b3234439"
+      },
+      {
+        "name": "regularized-game-proof",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/mathematical-sciences/operations-research/regularized-game-proof",
+        "digest": "sha256:9393c3703f47bf4e5cb47c60b95a77dc289181c28d92fb19ad21f117264d7620"
+      },
+      {
+        "name": "highdim-mediation-debiasing",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/mathematical-sciences/statistics/highdim-mediation-debiasing",
+        "digest": "sha256:38c9657e0bff8ccd4cb17995dc6b33ee51198fbf8975c64f841d41edc428611c"
+      },
+      {
+        "name": "small-area-equivalence",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/mathematical-sciences/statistics/small-area-equivalence",
+        "digest": "sha256:bf1325b183c1350259952249614d58fcf8d064995f437ce61046c55222b70000"
+      },
+      {
+        "name": "symbolic-regression",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/mathematical-sciences/statistics/symbolic-regression",
+        "digest": "sha256:41d5ad4b149e1aba1f70c61aa8a27e050a1dcf487568136f815087153e9819d7"
+      },
+      {
+        "name": "3x2pt-inference",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/physical-sciences/astronomy/3x2pt-inference",
+        "digest": "sha256:a365ca7285f68fab28c68d3cfdbcdaf208828de029762af1cb063cea95ccb62a"
+      },
+      {
+        "name": "cmb-cross-inference",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/physical-sciences/astronomy/cmb-cross-inference",
+        "digest": "sha256:8e9f7df7b02de60c33c1e6bfb59178e3285b62373a10f042a860ae72f69f7ba1"
+      },
+      {
+        "name": "neo-orbit-determination",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/physical-sciences/astronomy/neo-orbit-determination",
+        "digest": "sha256:3cfaaef11e5634ea2fe51e867fad766233999a74cb5470643f069d6223b1e79c"
+      },
+      {
+        "name": "rv-astrometry-fitting",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/physical-sciences/astronomy/rv-astrometry-fitting",
+        "digest": "sha256:0a92f5f61073425c5de99657e7f944cb06b29ff2254f0f0cd7909150a2b6b091"
+      },
+      {
+        "name": "tess-transit-vetting",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/physical-sciences/astronomy/tess-transit-vetting",
+        "digest": "sha256:5d0e5ad5c748b8fa2ca031d0f01e28422c3cd53bf8ce02f5b9818044e51fb3a0"
+      },
+      {
+        "name": "variable-star-vetting",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/physical-sciences/astronomy/variable-star-vetting",
+        "digest": "sha256:e3ff46161367dd085ae3df42fe5542f04ce6f36abdae5e5c5d7a86406f2343c3"
+      },
+      {
+        "name": "geometric-pharmacophore-alignment",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/physical-sciences/chemistry/geometric-pharmacophore-alignment",
+        "digest": "sha256:0b7a4dee66b3f75b49b3c05966d4156b37da849d66bf8684fae2ac9572ccb2c4"
+      },
+      {
+        "name": "rdkit-ic-constraints",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/physical-sciences/chemistry/rdkit-ic-constraints",
+        "digest": "sha256:b7ef7a8cf9f1d55d92bd5110e0e1aeb0a25a239d01e40cc020a4e712da26e30a"
+      },
+      {
+        "name": "nanoindentation-property-extraction",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/physical-sciences/materials-science/nanoindentation-property-extraction",
+        "digest": "sha256:c13e932e80969639512895e2e7664877e6da388fc0e8e62feaed95a918f6976f"
+      },
+      {
+        "name": "si-fracture-fbc",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/physical-sciences/materials-science/si-fracture-fbc",
+        "digest": "sha256:8d79115157d7a66052112888dc7e730361cef22397228f1fdbdb6ad3a4950401"
+      },
+      {
+        "name": "stacking-disorder-diffraction",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/physical-sciences/materials-science/stacking-disorder-diffraction",
+        "digest": "sha256:e214e77454e21845d0ab06cc253a9aa342701009a8437904bb07dd033835096f"
+      },
+      {
+        "name": "xrd-multiphase-qpa",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/physical-sciences/materials-science/xrd-multiphase-qpa",
+        "digest": "sha256:9ac1724d2ad5123e08ab94a05008e2ec304fa58cf7bcce79b320a12602c94753"
+      },
+      {
+        "name": "frustrated-heisenberg-nqs",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/physical-sciences/physics/frustrated-heisenberg-nqs",
+        "digest": "sha256:ef668d52526dafdc645aebbcbffa50367039d99e3a2c3b44f642a4455a01864d"
+      },
+      {
+        "name": "inverse-lithography",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/physical-sciences/physics/inverse-lithography",
+        "digest": "sha256:44caeca3b706985b9b42a79d77ed5772f6bbe2187f66bd8a773aa2fe447665e3"
+      },
+      {
+        "name": "inverse-waveguide-shape",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/physical-sciences/physics/inverse-waveguide-shape",
+        "digest": "sha256:209fa2a7a750ce345474c5ad7d8dc12538eebd3c24322aaf0a8be8432e344b91"
+      },
+      {
+        "name": "leaky-bloch-meep",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/physical-sciences/physics/leaky-bloch-meep",
+        "digest": "sha256:4797767997a0b58e27404c42c2dd1ca6eac1416b4882c54f3df24b06a92a91e8"
+      },
+      {
+        "name": "spin-glass-groundstate",
+        "git_url": "https://github.com/harbor-framework/terminal-bench-science.git",
+        "git_commit_id": "f81afac4f11048e77a15dfc8fb1dbfb897fea0ce",
+        "path": "tasks/physical-sciences/physics/spin-glass-groundstate",
+        "digest": "sha256:ce7d3647184dcffb96b6e966ec37813d8aafc87e02bab32a53ce07277ddb48cc"
+      }
+    ]
+  }
+]
